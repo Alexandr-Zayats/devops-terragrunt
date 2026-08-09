@@ -1,0 +1,10 @@
+.terragrunt-cache/
+.terragrunt-stack/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.env
+*.pem
+*.key

@@ -1,0 +1,16 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "sts:AssumeRole",
+        "sts:TagSession"
+      ],
+      "Resource": [
+        "arn:aws:iam::585768168634:role/demo-platform-stg-common",
+        "arn:aws:iam::664418984260:role/demo-platform-prod-common"
+      ]
+    }
+  ]
+}
