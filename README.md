@@ -6,6 +6,12 @@
 
 Composable Terragrunt units and stacks for dependency-aware, multi-environment cloud platforms. The repository separates reusable infrastructure intent from environment values, credentials and remote-state configuration.
 
+## Project profile
+
+The composition layer above Terraform modules: units provide reusable intent,
+while stacks express dependency-aware platform topology. Run plans from a
+dedicated environment repository that owns state and provider configuration.
+
 ## What is included
 
 | Layer | Examples |
